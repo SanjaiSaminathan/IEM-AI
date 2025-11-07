@@ -18,7 +18,7 @@ user_input = st.text_input("Enter the Question:")
 if st.button("Process"):
     
     # Set your API key
-    co = cohere.Client("vqTej7Mv9k4DZOUnzVrciquxeZail4uhkt1roip3")
+    co = cohere.Client("[REDACTED_BY_KEYGUARDIAN]")
 
     # Define context and question
     context = """
